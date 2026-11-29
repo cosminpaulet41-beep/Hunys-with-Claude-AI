@@ -12,7 +12,7 @@
 O versiune modificată a SmartTube (YouTube fără reclame pentru Android TV), făcută pentru un proiector Android 14 (X1BR, 1 GB RAM, 1280×720). Se instalează lângă SmartTube-ul oficial.
 
 ### Ce are în plus
-- **Player ca la YouTube:** timpii deasupra barei, ⏮ ▶ ⏭ în centru, canal / Descriere / Abonează-te în stânga, like, dislike, modul de noapte, ⚙, comentarii, playlist și subtitrări în dreapta; butoanele și scrisul lor sunt cu 25% mai mari.
+- **Player ca la YouTube:** timpii deasupra barei, ⏮ ▶ ⏭ în centru, canal / Descriere / Abonează-te în stânga, like, dislike, modul de noapte, ⚙, comentarii, playlist și subtitrări în dreapta; butoanele și scrisul lor sunt cu 15% mai mari.
 - **Repere (capitole):** ↑ de pe bara video deschide capitolele, pe carduri late cu titlul scris mare; rămân pe ecran 30 de secunde. Nu mai apar ca rând separat sub player.
 - **Meniul ⚙:** Calitate, Limbă audio, Viteză, Repetare, PiP, Doar sunet, Căutare, Statistici.
 - **← → în două apăsări:** prima apăsare arată bara, a doua derulează 10 secunde.
@@ -20,7 +20,7 @@ O versiune modificată a SmartTube (YouTube fără reclame pentru Android TV), f
 - **Calitate:** fiecare deschidere pornește la 720p (se schimbă în Setări Hunys); nimic peste 1080p.
 - **10 teme întunecate**, fontul Inter, scris puțin mai mare, bară laterală rotunjită care se strânge în iconițe.
 - **Bara laterală:** deschisă, se termină puțin după cel mai lung cuvânt, iar butonul selectat e rotund de jur împrejur; strânsă, iconițele stau mereu pe loc, iar secțiunea curentă are un cerc albastru transparent.
-- **Căutare, cont și lună mereu sus:** în bara deschisă, pe orice secțiune; cu bara strânsă, lângă ea, peste o bandă închisă (se ascund doar la Shorts-urile mari).
+- **Căutare, cont și lună mereu sus:** în bara deschisă, la jumătate între marginea de sus și Home, pe orice secțiune; cu bara strânsă, lângă ea, peste o bandă închisă (se ascund doar la Shorts-urile mari).
 - **Podcasturi:** secțiune nouă în bară și în „Set-up sections”.
 - **Conectează telefonul (cod TV)** în Setări Hunys: codul de 12 cifre mare și albastru, cu pașii pentru aplicația YouTube de pe telefon.
 - **Shorts mari** pe Acasă și în fila Shorts: cardurile ocupă tot ecranul de sub titlu; Shorts-ul selectat pornește în card după 1 secundă, cu sunet, și se reia la final (OK deschide playerul).
@@ -46,7 +46,7 @@ O versiune modificată a SmartTube (YouTube fără reclame pentru Android TV), f
 A modified SmartTube (ad-free YouTube for Android TV), built for an Android 14 projector (X1BR, 1 GB RAM, 1280×720). It installs next to the official SmartTube.
 
 ### What it adds
-- **YouTube-like player:** times above the bar, prev / play / next in the center, channel / Description / Subscribe on the left, like, dislike, night mode, ⚙, comments, playlist and subtitles on the right; the buttons and their text are 25% bigger.
+- **YouTube-like player:** times above the bar, prev / play / next in the center, channel / Description / Subscribe on the left, like, dislike, night mode, ⚙, comments, playlist and subtitles on the right; the buttons and their text are 15% bigger.
 - **Chapters:** up from the progress bar opens the chapters, on wide cards with big titles; they stay on screen for 30 seconds. They no longer show up as a separate row under the player.
 - **⚙ menu:** Quality, Audio language, Speed, Repeat, PiP, Audio only, Search, Stats.
 - **Left/right in two presses:** the first press shows the bar, the second one seeks 10 seconds.
@@ -54,7 +54,7 @@ A modified SmartTube (ad-free YouTube for Android TV), built for an Android 14 p
 - **Quality:** every launch starts at 720p (changeable in Hunys settings); nothing above 1080p.
 - **10 dark themes**, Inter font, slightly larger text, rounded sidebar that collapses to icons.
 - **Sidebar:** when open it ends just after the longest word and the selected button is fully rounded; when collapsed the icons always stay in place and the current section has a translucent blue circle.
-- **Search, account and moon always on top:** inside the open sidebar on every section; next to the collapsed sidebar, over a dark band (hidden only on big Shorts).
+- **Search, account and moon always on top:** inside the open sidebar, halfway between its top edge and Home, on every section; next to the collapsed sidebar, over a dark band (hidden only on big Shorts).
 - **Podcasts:** new section in the sidebar and in "Set-up sections".
 - **Connect phone (TV code)** in Hunys settings: the 12-digit code big and blue, with the steps for the YouTube app on the phone.
 - **Big Shorts** on Home and in the Shorts tab: the cards fill the screen below the title; the selected Short starts in its card after 1 second, with sound, and starts over at the end (OK opens the player).

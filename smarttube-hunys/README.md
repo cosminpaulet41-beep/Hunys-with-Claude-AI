@@ -3,7 +3,7 @@
 **Autor / Author:** Hunys with Claude AI · **Bazat pe / Based on:** [SmartTube](https://github.com/yuliskov/SmartTube) de/by yuliskov · **Licență / License:** MIT
 
 **Cod sursă / Source code:** [github.com/cosminpaulet41-beep/SmartTube](https://github.com/cosminpaulet41-beep/SmartTube)
-**Descărcare / Download:** [Releases → hunys-latest](https://github.com/cosminpaulet41-beep/SmartTube/releases/tag/hunys-latest) (`SmartTube-Hunys-armeabi-v7a.apk` pentru proiector / for the projector)
+**Descărcare / Download:** [Releases → hunys-latest](https://github.com/cosminpaulet41-beep/SmartTube/releases/tag/hunys-latest) (`SmartTube-Hunys-armeabi-v7a.apk` pentru proiector / for the projector · `SmartTube-Hunys-Mobile.apk` pentru telefon și tabletă / for phone and tablet)
 
 ---
 
@@ -39,6 +39,16 @@ O versiune modificată a SmartTube (YouTube fără reclame pentru Android TV), f
 - Meniul de pe clip începe cu „Nu mă interesează” și „Nu recomanda canalul”.
 - În română și engleză.
 
+### SmartTube Hunys Mobile (telefon și tabletă) — pasul 1
+Aplicație separată (`SmartTube-Hunys-Mobile.apk`, numele pe telefon: **HunysTube**), cu ecrane făcute pentru atingere, peste aceleași funcții ca pe TV. Merge fără serviciile Google Play.
+- **Acasă ca la YouTube:** sus HunysTube, luna, căutarea și contul; dedesubt filtrele (Toate, Muzică, Gaming, Știri, Podcasturi…); jos Acasă, Shorts, Abonamente și Tu. Pe tabletă clipurile stau pe mai multe coloane.
+- **Playerul:** clipul sus, apoi titlul, canalul cu Abonează-te, butoanele like (cu număr), dislike, lună, Distribuie, Salvează, căsuța de comentarii și sugestiile. Pe tabletă culcată, sugestiile sunt în dreapta.
+- **Gesturi:** glisezi în sus pe clip pentru tot ecranul și în jos ca să revii; dublă atingere stânga/dreapta pentru −10 / +10 secunde, iar fiecare atingere în plus mai adaugă 10 secunde. Telefonul culcat trece singur pe tot ecranul.
+- **Fereastră plutitoare** când apeși Acasă în timpul unui clip și **redare cu ecranul stins**.
+- **Conectarea contului cu cod** (yt.be/activate): butonul „Deschide pagina pe telefon” completează singur codul.
+- **Căutare** cu sugestii, **meniuri și setări** într-o fereastră care urcă de jos, **comentarii** citite din căsuța de sub clip.
+- Urmează: Shorts pe tot ecranul (glisare sus/jos), setările Hunys pentru telefon, mini-player.
+
 ---
 
 ## 🇬🇧 English
@@ -72,6 +82,16 @@ A modified SmartTube (ad-free YouTube for Android TV), built for an Android 14 p
 - Based on SmartTube 32.72.
 - The video menu starts with "Not interested" and "Don't recommend channel".
 - In Romanian and English.
+
+### SmartTube Hunys Mobile (phone and tablet) — step 1
+A separate app (`SmartTube-Hunys-Mobile.apk`, name on the phone: **HunysTube**) with touch screens on top of the same features as the TV app. Works without Google Play services.
+- **YouTube-like Home:** HunysTube, moon, search and account at the top; chips below (All, Music, Gaming, News, Podcasts…); Home, Shorts, Subscriptions and You at the bottom. On tablets the videos use several columns.
+- **Player:** the video on top, then the title, the channel with Subscribe, the buttons like (with count), dislike, moon, Share, Save, the comments box and the suggestions. On a tablet in landscape the suggestions are on the right.
+- **Gestures:** swipe up on the video for full screen and down to come back; double tap left/right for −10 / +10 seconds, and every extra tap adds 10 more seconds. Turning the phone sideways goes full screen by itself.
+- **Floating window** when you press Home during a video and **playback with the screen off**.
+- **Account sign-in with a code** (yt.be/activate): the "Open the page on this phone" button fills in the code by itself.
+- **Search** with suggestions, **menus and settings** in a window that slides up from the bottom, **comments** opened from the box below the video.
+- Next: full-screen Shorts (swipe up/down), Hunys settings for the phone, mini player.
 
 ---
 

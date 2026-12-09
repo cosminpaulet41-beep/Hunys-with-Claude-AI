@@ -39,7 +39,7 @@ O versiune modificată a SmartTube (YouTube fără reclame pentru Android TV), f
 - Meniul de pe clip începe cu „Nu mă interesează” și „Nu recomanda canalul”.
 - În română și engleză.
 
-### SmartTube Hunys Mobile (telefon și tabletă) — pasul 1
+### SmartTube Hunys Mobile (telefon și tabletă)
 Aplicație separată (`SmartTube-Hunys-Mobile.apk`, numele pe telefon: **HunysTube**), cu ecrane făcute pentru atingere, peste aceleași funcții ca pe TV. Merge fără serviciile Google Play.
 - **Acasă ca la YouTube:** sus HunysTube, luna, căutarea și contul; dedesubt filtrele (Toate, Muzică, Gaming, Știri, Podcasturi…); jos Acasă, Shorts, Abonamente și Tu. Pe tabletă clipurile stau pe mai multe coloane.
 - **Playerul:** clipul sus, apoi titlul, canalul cu Abonează-te, butoanele like (cu număr), dislike, lună, Distribuie, Salvează, căsuța de comentarii și sugestiile. Pe tabletă culcată, sugestiile sunt în dreapta.
@@ -47,7 +47,12 @@ Aplicație separată (`SmartTube-Hunys-Mobile.apk`, numele pe telefon: **HunysTu
 - **Fereastră plutitoare** când apeși Acasă în timpul unui clip și **redare cu ecranul stins**.
 - **Conectarea contului cu cod** (yt.be/activate): butonul „Deschide pagina pe telefon” completează singur codul.
 - **Căutare** cu sugestii, **meniuri și setări** într-o fereastră care urcă de jos, **comentarii** citite din căsuța de sub clip.
-- Urmează: Shorts pe tot ecranul (glisare sus/jos), setările Hunys pentru telefon, mini-player.
+- **Shorts pe tot ecranul** (din fila Shorts, de pe Acasă, din căutare sau de pe un canal): glisezi sus/jos între ele; în dreapta like, dislike, comentarii, Distribuie, Salvează și meniul ⋮ (Descriere, Nu sunt interesat, Nu recomanda canalul, Salvează în playlist, Subtitrări, Calitate, Întunecare, Copiază linkul). Atingere = pauză, dublă atingere = like, clipul se reia singur.
+- **Mini-player:** glisezi în jos pe clip și el continuă jos, peste Acasă; atingi sau glisezi în sus ca să revii. Pe tot ecranul, glisarea în sus arată sugestiile, iar în partea dreaptă glisezi pentru volum.
+- **Redare în fundal cu notificare:** cu ecranul stins sau în altă aplicație, sunetul continuă, cu butoane Pauză / Următorul / Închide pe ecranul blocat.
+- **Sfaturi pentru gesturi**, afișate până faci gestul o dată.
+- **Setări Hunys pentru telefon** (Tu → Setări → Setări Hunys): graficul datelor pe 30 de zile (atingi o bară pentru zi), Azi / Luna asta / Media lunară, comutatoare pentru dubla atingere, volum, redare în fundal și fereastra plutitoare, calitatea de pornire 480/720/1080p, volum stabil, întunecare.
+- **Înapoi** în player închide clipul.
 
 ---
 
@@ -83,7 +88,7 @@ A modified SmartTube (ad-free YouTube for Android TV), built for an Android 14 p
 - The video menu starts with "Not interested" and "Don't recommend channel".
 - In Romanian and English.
 
-### SmartTube Hunys Mobile (phone and tablet) — step 1
+### SmartTube Hunys Mobile (phone and tablet)
 A separate app (`SmartTube-Hunys-Mobile.apk`, name on the phone: **HunysTube**) with touch screens on top of the same features as the TV app. Works without Google Play services.
 - **YouTube-like Home:** HunysTube, moon, search and account at the top; chips below (All, Music, Gaming, News, Podcasts…); Home, Shorts, Subscriptions and You at the bottom. On tablets the videos use several columns.
 - **Player:** the video on top, then the title, the channel with Subscribe, the buttons like (with count), dislike, moon, Share, Save, the comments box and the suggestions. On a tablet in landscape the suggestions are on the right.
@@ -91,7 +96,12 @@ A separate app (`SmartTube-Hunys-Mobile.apk`, name on the phone: **HunysTube**) 
 - **Floating window** when you press Home during a video and **playback with the screen off**.
 - **Account sign-in with a code** (yt.be/activate): the "Open the page on this phone" button fills in the code by itself.
 - **Search** with suggestions, **menus and settings** in a window that slides up from the bottom, **comments** opened from the box below the video.
-- Next: full-screen Shorts (swipe up/down), Hunys settings for the phone, mini player.
+- **Full-screen Shorts** (from the Shorts tab, Home, search or a channel): swipe up/down between them; on the right like, dislike, comments, Share, Save and the ⋮ menu (Description, Not interested, Don't recommend channel, Save to playlist, Subtitles, Quality, Dimming, Copy link). Tap = pause, double tap = like, the clip starts over by itself.
+- **Mini player:** swipe down on the video and it keeps playing at the bottom, over Home; tap it or swipe up to go back. In full screen, swiping up shows the suggestions and swiping on the right side changes the volume.
+- **Background playback with a notification:** with the screen off or in another app the sound keeps going, with Pause / Next / Close buttons on the lock screen.
+- **Gesture tips**, shown until you do the gesture once.
+- **Hunys settings for the phone** (You → Settings → Hunys settings): the 30-day data chart (tap a bar for its day), Today / This month / Monthly average, switches for double tap, volume, background playback and the floating window, start quality 480/720/1080p, stable volume, dimming.
+- **Back** in the player closes the video.
 
 ---
 

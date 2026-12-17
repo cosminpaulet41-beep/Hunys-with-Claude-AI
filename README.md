@@ -11,5 +11,6 @@ Open source apps and games made by Hunys together with Claude AI.
 | [Pas Volum](pas-volum/) | Tastele de volum ale telecomenzii sar mai multe trepte deodată. · The remote's volume keys jump several steps at once. |
 | [Semafor](semafor/) | O întrebare pentru permisul auto la fiecare deblocare, direct din mediul de învățare Școala Rutieră. · A driving-licence question every time you unlock, straight from the Școala Rutieră learning environment. |
 | [Penumbra](penumbra/) | Întunecă ecranul mai mult decât luminozitatea minimă, cu filtru cald, notificare și buton rapid. · Dims the screen below minimum brightness, with a warm filter, notification controls and a Quick Settings tile. |
+| [Aproape](aproape/) | Leagă vârstnicii și familiile lor de oameni din apropiere care vor să ajute și să câștige bani în timpul liber: cumpărături, drum la doctor, companie. Versiune de probă. · Connects older people and their families with people nearby who want to help and earn money in their free time: shopping, trips to the doctor, company. Trial version. |
 
 Toate proiectele sunt sub licența [MIT](LICENSE). · All projects are under the [MIT](LICENSE) license.

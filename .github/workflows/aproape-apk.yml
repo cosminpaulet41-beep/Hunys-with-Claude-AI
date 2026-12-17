@@ -1,0 +1,59 @@
+name: Aproape APK
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'aproape/**'
+      - '.github/workflows/aproape-apk.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: Build the APK
+        working-directory: aproape/android
+        run: gradle assembleRelease --no-daemon --stacktrace
+
+      - name: Name the APK
+        run: cp aproape/android/app/build/outputs/apk/release/app-release.apk Aproape.apk
+
+      # Android's Bluetooth refuses .apk files but accepts .zip, so ship a zipped copy for sending by Bluetooth.
+      - name: Zip a copy for Bluetooth
+        run: zip -j Aproape-bluetooth.zip Aproape.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Aproape-apk
+          path: Aproape.apk
+
+      - name: Publish a release with the APK
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: aproape-build-${{ github.run_number }}
+          name: Aproape · build ${{ github.run_number }}
+          make_latest: false
+          files: |
+            Aproape.apk
+            Aproape-bluetooth.zip
+          body: |
+            **RO:** Aproape leagă vârstnicii și familiile lor de oameni din apropiere care vor să ajute (versiune de probă). Descarcă `Aproape.apk` de mai jos și deschide-l pe telefon ca să-l instalezi (permite instalarea din surse necunoscute dacă îți cere). Versiunile noi se instalează peste cea veche, fără să pierzi datele.
+            Ca să-l trimiți altui telefon prin Bluetooth, trimite `Aproape-bluetooth.zip` (Bluetooth-ul de pe Android nu acceptă fișiere .apk), apoi extrage-l pe celălalt telefon și apasă pe APK.
+
+            **EN:** Aproape connects older people and their families with people nearby who want to help (trial version). Download `Aproape.apk` below and open it on your phone to install (allow installs from unknown sources if asked). New versions install over the old one and keep your data.
+            To send it to another phone by Bluetooth, send `Aproape-bluetooth.zip` (Android's Bluetooth won't accept .apk files), then extract it on the other phone and tap the APK.

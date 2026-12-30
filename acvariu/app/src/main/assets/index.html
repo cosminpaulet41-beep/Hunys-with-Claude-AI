@@ -1,0 +1,51 @@
+<!doctype html>
+<!-- Acvariul meu / My Aquarium. Autor / Author: Hunys with Claude AI. Licență / License: MIT -->
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Acvariul meu</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;user-select:none}
+html,body{height:100%;overflow:hidden;background:#0d3a3e;color:#fff;font-family:system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none}
+button{font:700 14px system-ui,sans-serif;border:0;border-radius:14px;background:#fff;color:#08202c;min-height:44px;padding:6px 10px}
+button:disabled{opacity:.45}
+input{font:16px system-ui;border-radius:10px;border:1px solid #567;padding:8px;background:#fff;color:#000;user-select:text;min-width:0;width:100%}
+.glass{background:rgba(4,18,26,.8);border-radius:14px}
+#top{position:fixed;left:12px;right:12px;top:10px;display:flex;gap:8px;align-items:center}
+#title{flex:1;text-shadow:0 1px 4px #000}
+#title b{font-size:21px;display:block}
+#title span{font-size:13px}
+#coins{padding:12px 14px;font-weight:700;color:#ffd86b}
+#lang{background:#06151c;color:#fff;border:1px solid #9bb}
+#bottom{position:fixed;left:10px;right:10px;bottom:10px;display:flex;flex-direction:column;gap:7px}
+#stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;text-align:center;font-size:11px}
+#stats div{padding:7px 1px}
+#stats b{display:block;font-size:14px}
+.bad b{color:#ff9d8a}
+#hint{padding:9px 13px;font-size:13px;display:flex;justify-content:space-between;gap:8px}
+#nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+#nav button{min-height:52px}
+#feed{background:#ffb13c}
+#sheet{position:fixed;left:0;right:0;bottom:0;max-height:66%;overflow-y:auto;background:#082430;border-radius:22px 22px 0 0;padding:14px 14px 20px;box-shadow:0 -6px 24px rgba(0,0,0,.5);display:none}
+#sheet h2{font-size:18px;display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+#sheet h3{font-size:14px;color:#9fd8e0;margin:12px 0 6px}
+.row{display:flex;gap:10px;align-items:center;background:#0e3442;border-radius:14px;padding:9px;margin-bottom:7px}
+.row .t{flex:1;min-width:0;font-size:12px;line-height:1.45}
+.row .t b{font-size:15px;display:block}
+.row img{width:66px;height:52px;object-fit:contain}
+.bar{height:6px;border-radius:3px;background:#345;overflow:hidden;margin:2px 0 4px}
+.bar i{display:block;height:100%;background:#6fe0a0}
+#toast{position:fixed;left:30px;right:30px;top:74px;padding:10px 14px;text-align:center;font-size:14px;display:none;pointer-events:none}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="top"><div id="title"><b></b><span></span></div><div id="coins" class="glass"></div><button id="lang"></button></div>
+<div id="bottom"><div id="stats"></div><div id="hint" class="glass"></div><div id="nav"><button id="feed"></button><button id="care"></button><button id="shop"></button><button id="fishb"></button></div></div>
+<div id="sheet"></div>
+<div id="toast" class="glass"></div>
+<script src="game.js"></script>
+</body>
+</html>

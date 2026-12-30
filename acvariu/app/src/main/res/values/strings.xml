@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><resources><string name="app_name">Acvariul meu</string><style name="App" parent="@android:style/Theme.Material.NoActionBar"><item name="android:statusBarColor">#0d3a3e</item><item name="android:navigationBarColor">#0d3a3e</item><item name="android:windowBackground">@android:color/black</item></style></resources>

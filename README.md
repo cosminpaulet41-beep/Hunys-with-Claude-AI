@@ -10,6 +10,7 @@ Open source apps and games made by Hunys together with Claude AI.
 | [SmartTube Hunys](smarttube-hunys/) | YouTube fără reclame pentru proiector/TV, cu player ca la YouTube, repere, teme și mod de noapte. · Ad-free YouTube for a projector/TV with a YouTube-like player, chapters, themes and night mode. |
 | [Pas Volum](pas-volum/) | Tastele de volum ale telecomenzii sar mai multe trepte deodată. · The remote's volume keys jump several steps at once. |
 | [Semafor](semafor/) | O întrebare pentru permisul auto la fiecare deblocare, direct din mediul de învățare Școala Rutieră. · A driving-licence question every time you unlock, straight from the Școala Rutieră learning environment. |
+| [Acvariul meu](acvariu/) | Joc în care ai grijă de peștii dintr-un acvariu, în română și engleză. · An aquarium fish-care game in Romanian and English. |
 | [Penumbra](penumbra/) | Întunecă ecranul mai mult decât luminozitatea minimă, cu filtru cald, notificare și buton rapid. · Dims the screen below minimum brightness, with a warm filter, notification controls and a Quick Settings tile. |
 
 Toate proiectele sunt sub licența [MIT](LICENSE). · All projects are under the [MIT](LICENSE) license.
